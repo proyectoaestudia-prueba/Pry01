@@ -1,0 +1,15 @@
+{
+    "projectName":  "ProyectoEstudia-digital",
+    "webDir":  "codigo",
+    "githubUser":  "proyectoaestudia-prueba",
+    "repoName":  "ProyectoEstudia-digital",
+    "branch":  "main",
+    "port":  8000,
+    "status":  "configured",
+    "deployMethod":  "github-pages-workflow",
+    "publicUrl":  "https://proyectoaestudia-prueba.github.io/ProyectoEstudia-digital/",
+    "repoUrl":  "https://github.com/proyectoaestudia-prueba/ProyectoEstudia-digital",
+    "pagesSettingsUrl":  "https://github.com/proyectoaestudia-prueba/ProyectoEstudia-digital/settings/pages",
+    "lastDeployAt":  null,
+    "lastCommitMessage":  ""
+}

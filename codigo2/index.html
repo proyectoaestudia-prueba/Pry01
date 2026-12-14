@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f3ed">
+  <meta name="description" content="Encuentra tiendas D1 y Ara cerca de ti en Colombia.">
+  <title>Tiendas cerca de ti | D1 y Ara</title>
+  <link rel="preconnect" href="https://unpkg.com">
+  <link rel="preconnect" href="https://tile.openstreetmap.org">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Tiendas cerca de ti, inicio">
+      <span class="brand-mark" aria-hidden="true">+</span>
+      <span>Tiendas <strong>cerca de ti</strong></span>
+    </a>
+    <span class="country-tag"><span aria-hidden="true">●</span> Colombia</span>
+  </header>
+
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">BUSCA • EXPLORA • LLEGA</p>
+      <h1 id="page-title">Tu próxima tienda,<br><span>más cerca.</span></h1>
+      <p class="intro-copy">Encuentra tiendas D1 y Ara cerca de tu ubicación o de cualquier lugar de Colombia.</p>
+    </section>
+
+    <section class="search-panel" aria-label="Buscar tiendas">
+      <form id="search-form">
+        <label for="location-input">¿En dónde quieres buscar?</label>
+        <div class="search-controls">
+          <div class="location-field">
+            <span class="pin-icon" aria-hidden="true">⌖</span>
+            <input id="location-input" name="location" type="search" autocomplete="off"
+              placeholder="Escribe una ciudad o dirección" required>
+          </div>
+          <button class="location-button" id="locate-button" type="button" aria-label="Usar mi ubicación" title="Usar mi ubicación">
+            <span aria-hidden="true">◎</span>
+          </button>
+          <button class="search-button" id="search-button" type="submit">Buscar tiendas <span aria-hidden="true">→</span></button>
+        </div>
+      </form>
+      <div class="filter-row" role="group" aria-label="Filtrar por tienda">
+        <span class="filter-label">Mostrar:</span>
+        <button class="filter-chip is-active" type="button" data-filter="all" aria-pressed="true">Todas</button>
+        <button class="filter-chip" type="button" data-filter="d1" aria-pressed="false"><span class="brand-dot d1-dot"></span>D1</button>
+        <button class="filter-chip" type="button" data-filter="ara" aria-pressed="false"><span class="brand-dot ara-dot"></span>Ara</button>
+      </div>
+    </section>
+
+    <section class="results-layout" aria-label="Resultados de tiendas cercanas">
+      <div class="map-card">
+        <div id="map" role="application" aria-label="Mapa de tiendas D1 y Ara"></div>
+        <div class="map-legend" aria-label="Leyenda del mapa">
+          <span><i class="legend-dot d1-dot"></i>D1</span>
+          <span><i class="legend-dot ara-dot"></i>Ara</span>
+        </div>
+      </div>
+
+      <aside class="results-card" aria-labelledby="results-title">
+        <div class="results-heading">
+          <div>
+            <p class="eyebrow">CERCA DE TI</p>
+            <h2 id="results-title">Tiendas encontradas</h2>
+          </div>
+          <span class="result-count" id="result-count" aria-label="Cantidad de tiendas">0</span>
+        </div>
+        <p id="status-message" class="status-message" role="status" aria-live="polite">
+          Busca una ciudad o usa tu ubicación para ver las tiendas en el mapa.
+        </p>
+        <ul id="store-list" class="store-list"></ul>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Ubicaciones y mapa de <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a>. Se muestran hasta 100 resultados y los datos pueden estar incompletos.</p>
+    <p>Al buscar, la ubicación escrita se consulta en OpenStreetMap para encontrar lugares cercanos.</p>
+  </footer>
+</body>
+</html>

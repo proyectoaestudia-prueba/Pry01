@@ -1,0 +1,8 @@
+Tu URL pública de Ideario Digital:
+https://profeedisonvalencia-ia.github.io/ideas-digitales/
+
+Repositorio en GitHub:
+https://github.com/profeedisonvalencia-IA/ideas-digitales
+
+Configuración de GitHub Pages:
+https://github.com/profeedisonvalencia-IA/ideas-digitales/settings/pages
