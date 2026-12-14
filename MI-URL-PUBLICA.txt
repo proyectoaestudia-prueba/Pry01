@@ -1,8 +1,8 @@
-Tu URL pública de Ideario Digital:
-https://profeedisonvalencia-ia.github.io/ideas-digitales/
+﻿Tu URL pública de Ideario Digital:
+https://proyectoaestudia-prueba.github.io/Pry01/
 
 Repositorio en GitHub:
-https://github.com/profeedisonvalencia-IA/ideas-digitales
+https://github.com/proyectoaestudia-prueba/Pry01
 
 Configuración de GitHub Pages:
-https://github.com/profeedisonvalencia-IA/ideas-digitales/settings/pages
+https://github.com/proyectoaestudia-prueba/Pry01/settings/pages
