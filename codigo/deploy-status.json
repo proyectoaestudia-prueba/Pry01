@@ -2,14 +2,14 @@
     "projectName":  "ProyectoEstudia-digital",
     "webDir":  "codigo",
     "githubUser":  "proyectoaestudia-prueba",
-    "repoName":  "ProyectoEstudia-digital",
+    "repoName":  "Pry01",
     "branch":  "main",
     "port":  8000,
     "status":  "configured",
     "deployMethod":  "github-pages-workflow",
-    "publicUrl":  "https://proyectoaestudia-prueba.github.io/ProyectoEstudia-digital/",
-    "repoUrl":  "https://github.com/proyectoaestudia-prueba/ProyectoEstudia-digital",
-    "pagesSettingsUrl":  "https://github.com/proyectoaestudia-prueba/ProyectoEstudia-digital/settings/pages",
+    "publicUrl":  "https://proyectoaestudia-prueba.github.io/Pry01/",
+    "repoUrl":  "https://github.com/proyectoaestudia-prueba/Pry01",
+    "pagesSettingsUrl":  "https://github.com/proyectoaestudia-prueba/Pry01/settings/pages",
     "lastDeployAt":  null,
     "lastCommitMessage":  ""
 }
