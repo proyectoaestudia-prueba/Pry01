@@ -13,6 +13,7 @@ const statusMessage = document.getElementById('status-message');
 const storeList = document.getElementById('store-list');
 const resultCount = document.getElementById('result-count');
 const filterButtons = [...document.querySelectorAll('.filter-chip')];
+const cityButtons = [...document.querySelectorAll('.city-chip')];
 
 let map;
 let markersLayer;
@@ -272,9 +273,7 @@ async function searchNearby(center, locationName) {
   }
 }
 
-form.addEventListener('submit', async (event) => {
-  event.preventDefault();
-  const query = locationInput.value.trim();
+async function searchLocation(query) {
   if (!query) {
     setStatus('Escribe una ciudad o dirección para iniciar la búsqueda.', true);
     locationInput.focus();
@@ -282,6 +281,9 @@ form.addEventListener('submit', async (event) => {
   }
 
   searchButton.disabled = true;
+  cityButtons.forEach((button) => {
+    button.disabled = true;
+  });
   setStatus('Buscando ubicación…');
   try {
     const location = await findLocation(query);
@@ -290,8 +292,24 @@ form.addEventListener('submit', async (event) => {
     setStatus(getErrorMessage(error, 'No se pudo conectar para buscar esa ubicación. Inténtalo de nuevo.'), true);
   } finally {
     searchButton.disabled = false;
+    cityButtons.forEach((button) => {
+      button.disabled = false;
+    });
   }
+}
+
+form.addEventListener('submit', (event) => {
+  event.preventDefault();
+  void searchLocation(locationInput.value.trim());
 });
+
+for (const button of cityButtons) {
+  button.addEventListener('click', () => {
+    const city = button.dataset.city;
+    locationInput.value = city;
+    void searchLocation(city);
+  });
+}
 
 locateButton.addEventListener('click', () => {
   if (!navigator.geolocation) {
